@@ -43,4 +43,9 @@
         libero vel nunc consequat, quis tincidunt nisl eleifend. Cras bibendum enim a justo luctus
         vestibulum. Fusce dictum libero quis erat maximus, vitae volutpat diam dignissim.
     </string>
+    <string name="viewmodel_counter_app">ViewModel Counter App</string>
+    <string name="decrement_1">Decrement (-1)</string>
+    <string name="increment_1">Increment (+1)</string>
+    <string name="reset">Reset</string>
+    <string name="_0">0</string>
 </resources>
